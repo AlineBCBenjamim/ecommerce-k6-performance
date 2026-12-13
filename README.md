@@ -130,17 +130,25 @@ o que indica a API saturada durante o modelo aberto.
 
 ### Evidências
 
-**Terminal: thresholds violados e métricas customizadas**
+**Terminal: thresholds violados**
 
-![Thresholds e mensagem final do k6](test/k6/reports/evidencias/01-thresholds-terminal.png)
+![Thresholds (1/3): get_orders_failed e get_products_duration](test/k6/reports/evidencias/Bloco_thresholds1.png)
 
-![Métricas customizadas por endpoint (bloco CUSTOM)](test/k6/reports/evidencias/02-metricas-customizadas-terminal.png)
+![Thresholds (2/3): get_search_duration](test/k6/reports/evidencias/Bloco_thresholds2.png)
+
+![Thresholds (3/3): post_orders_failed e início do TOTAL RESULTS](test/k6/reports/evidencias/Bloco_thresholds3.png)
+
+**Terminal: métricas customizadas por endpoint (bloco CUSTOM)**
+
+![Bloco CUSTOM com as métricas por endpoint](test/k6/reports/evidencias/Bloco_custom.png)
+
+**Terminal: resumo da execução e mensagem final**
+
+![Execução e mensagem final de thresholds violados](test/k6/reports/evidencias/Mensagem_final_de_erro.png)
 
 **Relatório HTML (Web Dashboard)** em `test/k6/reports/relatorio-dashboard.html`
 
-![Dashboard: visão geral (request rate, duração e VUs)](test/k6/reports/evidencias/03-dashboard-visao-geral.png)
-
-![Dashboard: tempos de resposta ao longo do teste](test/k6/reports/evidencias/04-dashboard-tempos.png)
+![Dashboard: HTTP, execução e rede](test/k6/reports/evidencias/http-execution-network.png)
 
 ### Observações
 - Os valores variam com a máquina; o padrão (quais endpoints violam o SLO) se repete.
